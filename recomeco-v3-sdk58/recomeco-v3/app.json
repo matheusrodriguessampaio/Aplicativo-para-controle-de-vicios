@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Recomeço",
+    "slug": "recomeco-v3",
+    "version": "3.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-notifications"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.recomeco.app",
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ]
+    }
+  }
+}
